@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mohammed-almasqari.github.io/omar-tax/sitemap.xml

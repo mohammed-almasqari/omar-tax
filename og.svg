@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#041f18"/>
+      <stop offset="0.55" stop-color="#072d23"/>
+      <stop offset="1" stop-color="#115743"/>
+    </linearGradient>
+    <linearGradient id="gd" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#dfc176"/>
+      <stop offset="1" stop-color="#c9a24b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="160" cy="520" r="240" fill="#c9a24b" opacity="0.1"/>
+  <circle cx="1080" cy="80" r="180" fill="#187358" opacity="0.35"/>
+  <rect x="64" y="64" width="1072" height="502" rx="28" fill="none" stroke="#dfc176" stroke-opacity="0.28" stroke-width="2"/>
+  <rect x="978" y="114" width="96" height="96" rx="24" fill="url(#gd)"/>
+  <text x="1026" y="182" font-size="60" font-weight="700" text-anchor="middle" fill="#041f18" font-family="Tahoma,Arial">ع</text>
+  <text x="1074" y="295" font-size="64" font-weight="700" text-anchor="end" fill="#ffffff" font-family="Tahoma,Arial">إقراراتك الضريبية والزكوية في السعودية</text>
+  <text x="1074" y="378" font-size="54" font-weight="700" text-anchor="end" fill="#dfc176" font-family="Tahoma,Arial">بدقة نظامية وفي موعدها</text>
+  <text x="1074" y="452" font-size="32" text-anchor="end" fill="#dcebe4" font-family="Tahoma,Arial">عمر عاطف علي · محاسب أول · الرياض · خبرة 7 سنوات</text>
+  <text x="1074" y="510" font-size="24" text-anchor="end" fill="#c9a24b" font-family="Tahoma,Arial">ضريبة القيمة المضافة · الزكاة · مسك الدفاتر · Odoo 18 · متاجر زد</text>
+</svg>
