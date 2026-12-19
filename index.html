@@ -1139,8 +1139,7 @@ footer{background:var(--footer-bg);color:var(--footer-ink);padding:52px 0 32px;p
                 </div>
               </div>
               <div class="c-row"><span>ضريبة المخرجات (المبيعات)</span><b id="out" style="color:#f3dca0">75,000 ر.س</b></div>
-              <div class="c-row"><span>ضريبة المدخلات (المشتريات)</span><b id="inp" style="color:#70e5b9">45,000 ر.س</b></div>
-              <div class="c-row" style="border-bottom:0"><span>صافي المبيعات قبل الضريبة</span><b id="net-sales">500,000 ر.س</b></div>
+              <div class="c-row" style="border-bottom:0"><span>ضريبة المدخلات (المشتريات)</span><b id="inp" style="color:#70e5b9">45,000 ر.س</b></div>
             </div>
             <div>
               <div class="c-actions">
@@ -1763,11 +1762,9 @@ footer{background:var(--footer-bg);color:var(--footer-ink);padding:52px 0 32px;p
     const p = Math.max(0, Number($("purch").value) || 0);
     const o = mode === "ex" ? s * r : s - s / (1 + r);
     const i = mode === "ex" ? p * 0.15 : p - p / 1.15;
-    const netSales = mode === "ex" ? s : s - o;
     const net = o - i;
     $("out").textContent = fmt(o);
     $("inp").textContent = fmt(i);
-    $("net-sales").textContent = fmt(netSales);
     $("lbl").textContent = net >= 0 ? "المستحق للهيئة" : "الرصيد المسترد / الدائن";
     $("net").textContent = fmt(Math.abs(net));
     const tot = o + i;
