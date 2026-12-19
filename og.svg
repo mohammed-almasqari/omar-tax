@@ -1,20 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#06070a"/>
-      <stop offset="1" stop-color="#111520"/>
-    </linearGradient>
-    <linearGradient id="gd" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#fbf0c9"/>
-      <stop offset="1" stop-color="#c99f3f"/>
-    </linearGradient>
-  </defs>
-  <rect width="1200" height="630" fill="url(#bg)"/>
-  <circle cx="600" cy="40" r="380" fill="#d4af37" opacity="0.14"/>
-  <rect x="52" y="52" width="1096" height="526" rx="34" fill="none" stroke="#e5c372" stroke-opacity="0.32" stroke-width="2"/>
-  <circle cx="600" cy="170" r="52" fill="url(#gd)"/>
-  <text x="600" y="191" font-size="56" font-weight="900" text-anchor="middle" fill="#06070a" font-family="Tahoma,Arial">ع</text>
-  <text x="600" y="305" font-size="68" font-weight="900" text-anchor="middle" fill="#ffffff" font-family="Tahoma,Arial">الدقة الضريبية بمستوى يليق بمنشأتك</text>
-  <text x="600" y="388" font-size="40" font-weight="700" text-anchor="middle" fill="url(#gd)" font-family="Tahoma,Arial">عمر عاطف علي · إقرارات ضريبة القيمة المضافة والزكاة</text>
-  <text x="600" y="472" font-size="26" text-anchor="middle" fill="#9ba3b4" font-family="Tahoma,Arial">الرياض · خبرة 7 سنوات · Odoo 18 · متاجر زد · ZATCA</text>
+  <rect width="1200" height="630" fill="#faf6ef"/>
+  <rect x="44" y="44" width="1112" height="542" rx="28" fill="#ffffff" stroke="#c8a156" stroke-width="2.5"/>
+  <rect x="556" y="106" width="88" height="88" rx="22" fill="#134a3c" stroke="#c8a156" stroke-width="3"/>
+  <text x="600" y="168" font-size="52" font-weight="700" text-anchor="middle" fill="#faf6ef" font-family="Tahoma,Arial">ع</text>
+  <text x="600" y="286" font-size="56" font-weight="700" text-anchor="middle" fill="#1a2421" font-family="Tahoma,Arial">إقراراتك الضريبية والزكوية في السعودية</text>
+  <text x="600" y="366" font-size="44" font-weight="700" text-anchor="middle" fill="#9a7324" font-family="Tahoma,Arial">بدقة نظامية وفي موعدها</text>
+  <text x="600" y="448" font-size="28" text-anchor="middle" fill="#58635e" font-family="Tahoma,Arial">عمر عاطف علي · محاسب أول · الرياض · خبرة 7 سنوات</text>
+  <path d="M100 546 H1100" stroke="#c8a156" stroke-width="2" stroke-dasharray="12 8"/>
 </svg>

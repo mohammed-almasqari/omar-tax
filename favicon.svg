@@ -1,10 +1,4 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <defs>
-    <linearGradient id="gd" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#fbf0c9"/>
-      <stop offset="1" stop-color="#c99f3f"/>
-    </linearGradient>
-  </defs>
-  <circle cx="32" cy="32" r="30" fill="#06070a" stroke="url(#gd)" stroke-width="3"/>
-  <text x="32" y="43" font-size="34" font-weight="800" text-anchor="middle" fill="#fbf0c9" font-family="Tahoma,Arial">ع</text>
+  <rect width="64" height="64" rx="16" fill="#134a3c" stroke="#e5c378" stroke-width="3"/>
+  <text x="32" y="43" font-size="34" font-weight="700" text-anchor="middle" fill="#faf6ef" font-family="Tahoma,Arial">ع</text>
 </svg>
