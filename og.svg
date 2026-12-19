@@ -1,23 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#041f18"/>
-      <stop offset="0.55" stop-color="#072d23"/>
-      <stop offset="1" stop-color="#115743"/>
+      <stop offset="0" stop-color="#06070a"/>
+      <stop offset="1" stop-color="#111520"/>
     </linearGradient>
     <linearGradient id="gd" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#dfc176"/>
-      <stop offset="1" stop-color="#c9a24b"/>
+      <stop offset="0" stop-color="#fbf0c9"/>
+      <stop offset="1" stop-color="#c99f3f"/>
     </linearGradient>
   </defs>
   <rect width="1200" height="630" fill="url(#bg)"/>
-  <circle cx="160" cy="520" r="240" fill="#c9a24b" opacity="0.1"/>
-  <circle cx="1080" cy="80" r="180" fill="#187358" opacity="0.35"/>
-  <rect x="64" y="64" width="1072" height="502" rx="28" fill="none" stroke="#dfc176" stroke-opacity="0.28" stroke-width="2"/>
-  <rect x="978" y="114" width="96" height="96" rx="24" fill="url(#gd)"/>
-  <text x="1026" y="182" font-size="60" font-weight="700" text-anchor="middle" fill="#041f18" font-family="Tahoma,Arial">ع</text>
-  <text x="1074" y="295" font-size="64" font-weight="700" text-anchor="end" fill="#ffffff" font-family="Tahoma,Arial">إقراراتك الضريبية والزكوية في السعودية</text>
-  <text x="1074" y="378" font-size="54" font-weight="700" text-anchor="end" fill="#dfc176" font-family="Tahoma,Arial">بدقة نظامية وفي موعدها</text>
-  <text x="1074" y="452" font-size="32" text-anchor="end" fill="#dcebe4" font-family="Tahoma,Arial">عمر عاطف علي · محاسب أول · الرياض · خبرة 7 سنوات</text>
-  <text x="1074" y="510" font-size="24" text-anchor="end" fill="#c9a24b" font-family="Tahoma,Arial">ضريبة القيمة المضافة · الزكاة · مسك الدفاتر · Odoo 18 · متاجر زد</text>
+  <circle cx="600" cy="40" r="380" fill="#d4af37" opacity="0.14"/>
+  <rect x="52" y="52" width="1096" height="526" rx="34" fill="none" stroke="#e5c372" stroke-opacity="0.32" stroke-width="2"/>
+  <circle cx="600" cy="170" r="52" fill="url(#gd)"/>
+  <text x="600" y="191" font-size="56" font-weight="900" text-anchor="middle" fill="#06070a" font-family="Tahoma,Arial">ع</text>
+  <text x="600" y="305" font-size="68" font-weight="900" text-anchor="middle" fill="#ffffff" font-family="Tahoma,Arial">الدقة الضريبية بمستوى يليق بمنشأتك</text>
+  <text x="600" y="388" font-size="40" font-weight="700" text-anchor="middle" fill="url(#gd)" font-family="Tahoma,Arial">عمر عاطف علي · إقرارات ضريبة القيمة المضافة والزكاة</text>
+  <text x="600" y="472" font-size="26" text-anchor="middle" fill="#9ba3b4" font-family="Tahoma,Arial">الرياض · خبرة 7 سنوات · Odoo 18 · متاجر زد · ZATCA</text>
 </svg>

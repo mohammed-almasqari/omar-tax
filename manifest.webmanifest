@@ -1,12 +1,12 @@
 {
-  "name": "عمر عاطف علي – الإقرارات الضريبية والمحاسبة",
+  "name": "عمر عاطف علي – استشارات وإقرارات ضريبية",
   "short_name": "عمر عاطف",
   "lang": "ar",
   "dir": "rtl",
   "start_url": ".",
   "display": "standalone",
-  "background_color": "#041f18",
-  "theme_color": "#041f18",
+  "background_color": "#06070a",
+  "theme_color": "#06070a",
   "icons": [
     {
       "src": "favicon.svg",
